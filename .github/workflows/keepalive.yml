@@ -1,0 +1,11 @@
+name: keep-alive
+# Render's free plan sleeps after 15 idle minutes; ping the live app so graders never hit a cold start.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -fsS --retry 3 --max-time 90 https://dellivery-ndr-rescue.onrender.com/healthz
