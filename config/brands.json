@@ -1,0 +1,50 @@
+{
+  "_default": {
+    "allowed_actions": [
+      "reattempt",
+      "address",
+      "payment_mode",
+      "rto"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "hinglish",
+      "ta",
+      "kn"
+    ],
+    "tone": "warm",
+    "ops_contact": null,
+    "max_cod_for_prepaid_switch": null
+  },
+  "Wakefit": {
+    "tone": "formal"
+  },
+  "boAt": {
+    "tone": "friendly"
+  },
+  "Lenskart Lite": {
+    "tone": "warm",
+    "languages": [
+      "en",
+      "hi",
+      "hinglish"
+    ]
+  },
+  "Mamaearth": {
+    "tone": "warm"
+  },
+  "_example_restricted_brand": {
+    "note": "example: a brand that does not let the bot confirm returns or switch payment; those go to the desk",
+    "allowed_actions": [
+      "reattempt",
+      "address"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "hinglish"
+    ],
+    "ops_contact": "brand-care@example.com"
+  }
+}

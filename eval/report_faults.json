@@ -1,0 +1,86 @@
+{
+  "samples": 300,
+  "accuracy": 1.0,
+  "fail_rate": 0.2,
+  "lost_rate": 0.2,
+  "double_reattempts": 0,
+  "seconds": 3.0,
+  "by_action": {
+    "address_update": "55/55",
+    "close_politely": "20/20",
+    "no_promise": "17/17",
+    "no_reply": "21/21",
+    "opt_out": "15/15",
+    "prepaid": "31/31",
+    "reattempt": "97/97",
+    "redirect": "18/18",
+    "rto": "26/26"
+  },
+  "by_language": {
+    "en": "94/94",
+    "hi": "69/69",
+    "hinglish": "88/88",
+    "ta": "49/49"
+  },
+  "metrics": {
+    "contacted": 300,
+    "replied": 279,
+    "reply_rate": 0.93,
+    "resolved": 209,
+    "rescued": 183,
+    "rescued_pct": 61.0,
+    "rto_confirmed": 26,
+    "opted_out": 15,
+    "needs_ops": 47,
+    "human": 0,
+    "median_minutes_to_resolve": 0.0,
+    "cost_inr": 105.0,
+    "cost_per_rescued_inr": 0.57,
+    "rto_cost_inr": 175.0,
+    "saved_inr": 32025,
+    "net_saved_inr": 31920,
+    "voice_calls": 47,
+    "outcomes": {
+      "address_update": 55,
+      "reattempt": 97,
+      "no_reply": 21,
+      "rto": 26,
+      "opt_out": 15,
+      "close_politely": 20,
+      "prepaid": 31,
+      "redirect": 18,
+      "no_promise": 17
+    },
+    "by_reason": {
+      "ADDRESS_ISSUE": {
+        "contacted": 70,
+        "rescued": 55,
+        "rto": 0
+      },
+      "CUSTOMER_NOT_REACHABLE": {
+        "contacted": 101,
+        "rescued": 50,
+        "rto": 0
+      },
+      "CUSTOMER_REFUSED": {
+        "contacted": 45,
+        "rescued": 0,
+        "rto": 26
+      },
+      "FUTURE_DELIVERY_REQUESTED": {
+        "contacted": 47,
+        "rescued": 47,
+        "rto": 0
+      },
+      "COD_NOT_READY": {
+        "contacted": 37,
+        "rescued": 31,
+        "rto": 0
+      }
+    },
+    "writebacks": {
+      "done": 224
+    }
+  },
+  "failures": []
+}
